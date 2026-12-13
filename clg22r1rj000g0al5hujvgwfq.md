@@ -1,6 +1,6 @@
 ---
 title: "Secure your Python Code with Bandit"
-datePublished: Tue Apr 04 2023 09:45:16 GMT+0000 (Coordinated Universal Time)
+datePublished: 2023-04-04T09:45:16.975Z
 cuid: clg22r1rj000g0al5hujvgwfq
 slug: secure-your-python-code-with-bandit
 cover: https://cdn.hashnode.com/res/hashnode/image/upload/v1680601273329/69142e4b-ae85-4a43-b579-49c3647396f4.png
