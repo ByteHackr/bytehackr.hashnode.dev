@@ -2,7 +2,7 @@
 title: "Securing Your Python API: 4 Best Practices to Avoid Vulnerabilities"
 seoTitle: "4 Best Practices to Secure Python API"
 seoDescription: "Secure Python API with 4 best practices. Avoid insecure functions, implement authentication and access controls, and validate data to avoid vulnerabilities."
-datePublished: Sun Mar 26 2023 06:20:36 GMT+0000 (Coordinated Universal Time)
+datePublished: 2023-03-26T06:20:36.118Z
 cuid: clfp0h5sm000k09lf3gswhhrc
 slug: securing-your-python-api
 cover: https://cdn.hashnode.com/res/hashnode/image/upload/v1679811295938/d400bcb8-015d-483b-8926-788bc07a4c2a.png
