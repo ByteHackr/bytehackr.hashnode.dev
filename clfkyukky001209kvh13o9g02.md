@@ -1,6 +1,6 @@
 ---
 title: "10 Effective Tips for Strengthening Security in Fedora Linux"
-datePublished: Thu Mar 23 2023 10:23:57 GMT+0000 (Coordinated Universal Time)
+datePublished: 2023-03-23T10:23:57.874Z
 cuid: clfkyukky001209kvh13o9g02
 slug: securing-your-fedora-linux
 cover: https://cdn.hashnode.com/res/hashnode/image/upload/v1679566839341/a7df0b37-6459-4a2f-811b-f1ad7d4c33a7.png
