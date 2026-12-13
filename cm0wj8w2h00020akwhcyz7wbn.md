@@ -1,7 +1,7 @@
 ---
 title: "Understanding the Basics of ELF Files on Linux"
 seoTitle: "Understanding the Basics of ELF Files on Linux"
-datePublished: Tue Sep 10 2024 14:34:15 GMT+0000 (Coordinated Universal Time)
+datePublished: 2024-09-10T14:34:15.257Z
 cuid: cm0wj8w2h00020akwhcyz7wbn
 slug: understanding-the-basics-of-elf-files-on-linux
 cover: https://cdn.hashnode.com/res/hashnode/image/upload/v1725978678063/38a4e4a5-4654-470d-a8a8-97d33f7b48a0.png
