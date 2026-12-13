@@ -2,7 +2,7 @@
 title: "10 Essential Tips for Writing Secure C++ Code"
 seoTitle: "Write Secure C++ Code: 10 Essential Tips You Need to Know"
 seoDescription: ""10 Essential Tips for Writing Secure C++ Code" - Learn practical tips for writing more secure code, from avoiding vulnerabilities to using smart pointers."
-datePublished: Thu Mar 23 2023 09:44:11 GMT+0000 (Coordinated Universal Time)
+datePublished: 2023-03-23T09:44:11.703Z
 cuid: clfkxffef000l09mggwhs8nhb
 slug: secure-coding-in-cpp
 cover: https://cdn.hashnode.com/res/hashnode/image/upload/v1679584447685/9c8386b3-b07f-4265-a817-c61875bf4269.png
