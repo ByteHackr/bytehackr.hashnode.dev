@@ -1,6 +1,6 @@
 ---
 title: "Model Context Protocol (MCP) and Its Security Implications"
-datePublished: Thu Nov 13 2025 13:47:51 GMT+0000 (Coordinated Universal Time)
+datePublished: 2025-11-13T13:47:51.738Z
 cuid: cmhxhhoai000102jpgw9k6vxh
 slug: model-context-protocol-mcp-and-its-security-implications
 cover: https://cdn.hashnode.com/res/hashnode/image/upload/v1763042197067/37da5ecb-cba4-4331-b934-10d42d6e9b0d.png
