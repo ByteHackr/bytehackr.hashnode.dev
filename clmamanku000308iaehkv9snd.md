@@ -1,6 +1,6 @@
 ---
 title: "The Power of Stack Smashing Protector (SSP) in Software Security"
-datePublished: Fri Sep 08 2023 13:12:47 GMT+0000 (Coordinated Universal Time)
+datePublished: 2023-09-08T13:12:47.838Z
 cuid: clmamanku000308iaehkv9snd
 slug: the-power-of-stack-smashing-protector-ssp-in-software-security
 cover: https://cdn.hashnode.com/res/hashnode/image/upload/v1694177748271/8c706775-24ec-4f31-9bf4-1be61a6cd73f.png
