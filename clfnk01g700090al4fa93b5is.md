@@ -1,7 +1,7 @@
 ---
 title: "5 Best Practices for Secure Code Review: Strategies, Examples, and Tools"
 seoTitle: "Best practices for secure code review"
-datePublished: Sat Mar 25 2023 05:51:37 GMT+0000 (Coordinated Universal Time)
+datePublished: 2023-03-25T05:51:37.304Z
 cuid: clfnk01g700090al4fa93b5is
 slug: 5-best-practices-for-secure-code-review-strategies-examples-and-tools
 cover: https://cdn.hashnode.com/res/hashnode/image/upload/v1679723387376/408d4dbf-2b4f-41e1-b43c-e75a49d9e0bb.png
