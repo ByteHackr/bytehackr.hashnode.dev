@@ -1,6 +1,6 @@
 ---
 title: "Unlocking the Power of Linux Device Drivers"
-datePublished: Fri Oct 25 2024 08:39:31 GMT+0000 (Coordinated Universal Time)
+datePublished: 2024-10-25T08:39:31.961Z
 cuid: cm2ohe1rt000509jueowd34vj
 slug: unlocking-the-power-of-linux-device-drivers
 cover: https://cdn.hashnode.com/res/hashnode/image/upload/v1729849550883/7ae752a8-f19b-43ec-8fcc-ed29af7b9204.png
