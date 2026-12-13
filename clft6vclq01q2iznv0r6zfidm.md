@@ -2,7 +2,7 @@
 title: "Stay Ahead of the Game: Top 5 Tech News Apps and Platforms to Follow in 2023"
 seoTitle: "Top 5 Tech News Apps and Platforms to Follow in 2023"
 seoDescription: "Stay informed on the latest tech news in 2023 with our top 5 tech news apps and platforms. Get breaking news and insightful analysis all in one place."
-datePublished: Wed Mar 29 2023 04:30:40 GMT+0000 (Coordinated Universal Time)
+datePublished: 2023-03-29T04:30:40.511Z
 cuid: clft6vclq01q2iznv0r6zfidm
 slug: top-5-tech-news-apps-and-platforms
 cover: https://cdn.hashnode.com/res/hashnode/image/upload/v1680019058212/909d3398-d8f4-434e-8a40-9002b932300b.png
