@@ -1,7 +1,7 @@
 ---
 title: "Exploring the Use-After-Free Vulnerability"
 seoTitle: "How to Prevent Use-After-Free Vulnerability"
-datePublished: Sat Apr 15 2023 16:01:18 GMT+0000 (Coordinated Universal Time)
+datePublished: 2023-04-15T16:01:18.101Z
 cuid: clgi60zdh000a09l5eitg3keq
 slug: exploring-the-use-after-free-vulnerability
 cover: https://cdn.hashnode.com/res/hashnode/image/upload/v1681574341814/258deb0a-3cb0-44fd-855f-9b9e416d24bb.png
