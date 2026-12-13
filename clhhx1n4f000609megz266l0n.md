@@ -1,7 +1,7 @@
 ---
 title: "Understanding and Preventing NULL Pointer Dereference"
 seoTitle: "Top 5 Way to Prevent NULL Pointer Dereference"
-datePublished: Wed May 10 2023 16:29:34 GMT+0000 (Coordinated Universal Time)
+datePublished: 2023-05-10T16:29:34.671Z
 cuid: clhhx1n4f000609megz266l0n
 slug: understanding-and-preventing-null-pointer-dereference
 cover: https://cdn.hashnode.com/res/hashnode/image/upload/v1683736005446/1c39cd27-e514-4fac-b7bd-eadba5fa7545.png
