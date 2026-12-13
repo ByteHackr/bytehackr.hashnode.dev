@@ -1,6 +1,6 @@
 ---
 title: "5 Tips for Secure Coding in Python"
-datePublished: Thu Mar 23 2023 12:49:02 GMT+0000 (Coordinated Universal Time)
+datePublished: 2023-03-23T12:49:02.366Z
 cuid: clfl4150e000q09jxdzzs07c1
 slug: secure-coding-in-python
 cover: https://cdn.hashnode.com/res/hashnode/image/upload/v1679575570587/26018fce-d174-4213-baf8-1123c9c11e5b.png
