@@ -1,7 +1,7 @@
 ---
 title: "LINUX Systems Under Attack via Printing System (CUPS)"
 seoTitle: "LINUX Systems Under Attack via Printing System (CUPS)"
-datePublished: Fri Sep 27 2024 10:23:02 GMT+0000 (Coordinated Universal Time)
+datePublished: 2024-09-27T10:23:02.945Z
 cuid: cm1kkrbj5000709lc5xmk1vfu
 slug: linux-systems-under-attack-via-printing-system-cups
 cover: https://cdn.hashnode.com/res/hashnode/image/upload/v1727435276642/b10f0553-326c-449a-ba85-d1579f652a36.png
