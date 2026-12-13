@@ -2,7 +2,7 @@
 title: "Securing User Input in JavaScript"
 seoTitle: "Securing User Input in JavaScript"
 seoDescription: "Learn how to secure user input in JavaScript with input validation and sanitization techniques."
-datePublished: Mon Mar 27 2023 00:30:39 GMT+0000 (Coordinated Universal Time)
+datePublished: 2023-03-27T00:30:39.058Z
 cuid: clfq3ez2i01s1phnv18ef9se7
 slug: securing-user-input-in-javascript
 cover: https://cdn.hashnode.com/res/hashnode/image/upload/v1679824789593/067f84e0-9b61-400b-a00b-588c97e7f4e3.png
