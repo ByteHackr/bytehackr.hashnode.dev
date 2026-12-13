@@ -1,7 +1,7 @@
 ---
 title: "5 Way to Prevent Out of Bounds Write"
 seoTitle: "5 Way to Prevent Out of Bounds Write"
-datePublished: Sat May 06 2023 05:13:28 GMT+0000 (Coordinated Universal Time)
+datePublished: 2023-05-06T05:13:28.535Z
 cuid: clhbj4rfb000209mq3gtx25qt
 slug: 5-way-to-prevent-out-of-bounds-write
 cover: https://cdn.hashnode.com/res/hashnode/image/upload/v1683724874020/9e93cca5-16a2-411f-9ad9-83441bdfcc8b.png
