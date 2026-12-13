@@ -2,7 +2,7 @@
 title: "Static Code Analysis for C++: Improving Code Quality and Security"
 seoTitle: "Static Code Analysis for C++: Improving Code Quality and Security"
 seoDescription: "Learn how static code analysis can improve C++ code quality and security. Discover popular tools and find out how to identify and fix common issues."
-datePublished: Tue Mar 28 2023 06:29:05 GMT+0000 (Coordinated Universal Time)
+datePublished: 2023-03-28T06:29:05.608Z
 cuid: clfrvns94000d09l9dy25hmc6
 slug: static-code-analysis-for-cpp
 cover: https://cdn.hashnode.com/res/hashnode/image/upload/v1679932961044/304a2f47-e9cf-420d-acd5-370be650a3b4.png
