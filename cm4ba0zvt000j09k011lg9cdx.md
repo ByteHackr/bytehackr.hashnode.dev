@@ -1,7 +1,7 @@
 ---
 title: "Top 5 Compiler Flags to Prevent Stack-Based Attacks"
 seoTitle: "Top 5 Compiler Flags to Prevent Stack-Based Attacks"
-datePublished: Thu Dec 05 2024 12:11:50 GMT+0000 (Coordinated Universal Time)
+datePublished: 2024-12-05T12:11:50.057Z
 cuid: cm4ba0zvt000j09k011lg9cdx
 slug: top-5-compiler-flags-to-prevent-stack-based-attacks
 cover: https://cdn.hashnode.com/res/hashnode/image/upload/v1733400432032/58e7771d-b28d-4f6e-a2df-0602d3120fee.png
