@@ -1,6 +1,6 @@
 ---
 title: "5 Must-Read Books for Secure C and C++ Coding"
-datePublished: Thu Mar 23 2023 10:48:49 GMT+0000 (Coordinated Universal Time)
+datePublished: 2023-03-23T10:48:49.061Z
 cuid: clfkzqj6t000e0ak128ysh0qo
 slug: 5-must-read-books-for-secure-c-and-c-coding
 cover: https://cdn.hashnode.com/res/hashnode/image/upload/v1679568411053/e6db55ab-7275-43ba-8966-34a8ed8658d8.png
