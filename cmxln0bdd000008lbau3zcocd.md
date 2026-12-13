@@ -1,6 +1,6 @@
 ---
 title: "Authorization bypass in Foreman’s personal access tokens, SSH keys, and mail notifications"
-seoTitle: "Authorization bypass in Red Hat Satellite"
+seoTitle: "Authorization Bypass in Red Hat Satellite"
 seoDescription: "Deep dive into CVE-2026-86322, CVE-2026-86323, and CVE-2026-86324: authorization bypasses in Red Hat Satellite and Foreman PAT, SSH key & mail APIs."
 datePublished: 2026-12-13T09:24:22.755Z
 cuid: cmxln0bdd000008lbau3zcocd
