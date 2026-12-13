@@ -2,7 +2,7 @@
 title: "5 Effective Ways to Prevent Directory Traversal"
 seoTitle: "5 Effective Ways to Prevent Directory Traversal"
 seoDescription: "Prevent directory traversal vulnerabilities and enhance your application security with proven measures. Safeguard against unauthorized file access."
-datePublished: Sat May 20 2023 15:28:14 GMT+0000 (Coordinated Universal Time)
+datePublished: 2023-05-20T15:28:14.479Z
 cuid: clhw59a4v000709mm032igifo
 slug: 5-effective-ways-to-prevent-directory-traversal
 cover: https://cdn.hashnode.com/res/hashnode/image/upload/v1684596194916/bfb555ee-9fc8-4c39-9e09-da7f841cd929.png
