@@ -2,7 +2,7 @@
 title: "API Security Testing with Damn Vulnerable API (DVAPI)"
 seoTitle: "API Security Testing with Damn Vulnerable API (DVAPI)"
 seoDescription: "Explore DVAPI, a hands-on tool for learning API security testing based on the OWASP API Top 10 - 2023."
-datePublished: Mon Oct 14 2024 07:03:24 GMT+0000 (Coordinated Universal Time)
+datePublished: 2024-10-14T07:03:24.003Z
 cuid: cm28o41ur000f09k13iaqcqra
 slug: api-security-testing-with-damn-vulnerable-api-dvapi
 cover: https://cdn.hashnode.com/res/hashnode/image/upload/v1728889214559/aa354f42-0873-4eef-88bd-86e3d40ebd1f.png
